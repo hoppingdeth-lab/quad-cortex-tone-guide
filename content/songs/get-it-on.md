@@ -10,13 +10,13 @@ tone_type: "Crunch"
 draft: false
 
 chain:
-  - name: "Brit Blues"
+  - name: "Myth Drive"
     type: "overdrive"
-    description: "A low-gain, stock overdrive used as an ear-led source of grit and midrange focus. It is not a documented effect from the recording."
+    description: "A low-gain, stock Klon Centaur model used as an ear-led source of grit and midrange focus."
 
   - name: "Watt D103 Normal"
     type: "amp"
-    description: "Stock Hiwatt DR103 model used as a practical, clear British amp foundation. The recording amp has not been verified."
+    description: "Stock Hiwatt DR103 model used as a practical, clear British amp foundation."
 
   - name: "412 Watt S4123"
     type: "cab"
@@ -25,7 +25,7 @@ chain:
   - name: "Room"
     type: "reverb"
     optional: true
-    description: "Optional, very low room ambience to give the direct amp-and-cab tone a little space. This is an ear-led mix approximation, not a documented effect on the track."
+    description: "Optional, very low room ambience to give the direct amp-and-cab tone a little space."
 
 sound: >-
   Aim for an energetic blues-rock crunch: a solid low-mid foundation, clear
@@ -35,7 +35,7 @@ sound: >-
   basic riff tone remains consistent through the song.
 
 beginner_route: |-
-  Start with Watt D103 Normal and 412 Watt S4123. Add Brit Blues at low gain until the riff has a rough edge but still sounds clear.
+  Start with Watt D103 Normal and 412 Watt S4123. Add Myth Drive at low gain until the riff has a rough edge but still sounds clear.
   
   Keep Room bypassed at first. Play the main riff at an even volume, then use the second Scene for a small lift on the hook or ending.
 
@@ -69,9 +69,12 @@ build_steps:
     description: >-
       Add 412 Watt S4123 after the amp. If the cabinet controls allow it, begin with a dynamic microphone just off the speaker centre and slightly off axis. A low cut near 80 Hz and high cut around 8 kHz are optional starting points. Move the microphone towards the edge or lower the high cut if the pick attack is too sharp. 
 
-  - title: "Add a restrained overdrive"
+  - title: "Add Myth Drive"
     description: >-
-      Place Brit Blues before the amp. Start with low Drive, around 2–3/10, Tone near 5/10 and Level at unity. Raise Drive only until the riff gains the rough, forward edge you want. If the amp is already breaking up enough, reduce the pedal Drive or bypass the block.
+      Place Myth Drive before the amp. Start with low Gain, around 2–3/10,
+      Treble near 5/10 and Output at unity. Raise Gain only until the riff
+      gains the rough, forward edge you want. If the amp is already breaking
+      up enough, reduce Myth Drive Gain or bypass the block.
 
   - title: "Set optional room ambience"
     description: >-
@@ -79,32 +82,32 @@ build_steps:
 
   - title: "Balance the Scenes"
     description: >-
-      Set Scene A as the main riff tone. For Scene B, make a small increase in Brit Blues Drive or level and match the output so it gives a modest hook or ending lift. This is a useful performance option, not a claim that the original recording changes tone in this way.
+      Set Scene A as the main riff tone. For Scene B, make a small increase in Myth Drive Gain or Output and match the output so it gives a modest hook or ending lift. This is a useful performance option, not a claim that the original recording changes tone in this way.
 
 scenes:
   - id: "A"
     name: "Main Riff"
     description: >-
-      Use the base Watt D103 Normal and 412 Watt S4123 settings with Brit Blues at low gain. Leave Room bypassed or barely audible. Keep the riff tight and consistent, with enough attack for the notes to remain distinct.
+      Use the base Watt D103 Normal and 412 Watt S4123 settings with Myth Drive at low gain. Leave Room bypassed or barely audible. Keep the riff tight and consistent, with enough attack for the notes to remain distinct.
 
   - id: "B"
     name: "Hook Lift"
     description: >-
-      Keep the same serial chain and raise Brit Blues Drive or Level slightly for a modest lift on the hook, fills or ending. Match the Scene volume carefully. This is a practical live-use proposal, not a documented studio Scene or verified section-by-section rig change.
+      Keep the same serial chain and raise Myth Drive Gain or Output slightly for a modest lift on the hook, fills or ending. Match the Scene volume carefully. This is a practical live-use proposal, not a documented studio Scene or verified section-by-section rig change.
 
 troubleshooting:
   - problem: "The riff is too clean."
-    solution: "Raise Brit Blues Drive slightly. If that still lacks weight, increase the amp Volume a little while keeping the cabinet output controlled."
+    solution: "Raise Myth Drive Gain slightly. If that still lacks weight, increase the amp Volume a little while keeping the cabinet output controlled."
 
   - problem: "The sound is too compressed or fuzzy."
-    solution: "Lower Brit Blues Drive and check the guitar input level. Preserve the amp's attack rather than stacking more gain."
+    solution: "Lower Myth Drive Gain and check the guitar input level. Preserve the amp's attack rather than stacking more gain."
 
   - problem: "The tone is harsh."
     solution: "Reduce Presence first, then move the cabinet microphone further towards the speaker edge or lower the high cut slightly."
 
   - problem: "The tone is muddy."
-    solution: "Reduce Bass, lower the overdrive Drive, or raise the cabinet low cut a little. Keep the low mids strong enough to support the riff."
+    solution: "Reduce Bass, lower the overdrive Gain, or raise the cabinet low cut a little. Keep the low mids strong enough to support the riff."
 
   - problem: "The hook Scene is too loud."
-    solution: "Reduce Brit Blues Level or Scene output until it is only a small lift over the main riff."
+    solution: "Reduce Myth Drive Output or Scene output until it is only a small lift over the main riff."
 ---
