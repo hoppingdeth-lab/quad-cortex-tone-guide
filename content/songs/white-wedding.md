@@ -2,6 +2,7 @@
 title: "White Wedding"
 artist: "Billy Idol"
 album: "Billy Idol (1982)"
+date: "2026-11-29"
 description: "Steve Stevens's solid, direct Les Paul and Marshall sound, with a tightly picked low-string intro figure and an optional doubled texture."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "Les Paul-style guitar with a vintage-voiced bridge pickup."

@@ -2,6 +2,7 @@
 title: "This Charming Man"
 artist: "The Smiths"
 album: "Single (1983); later included on Hatful of Hollow (1984)"
+date: "2026-11-18"
 description: "Johnny Marr-inspired clean, chiming guitar with a Twin-style core and optional stereo width and reverse texture for the song’s layered arrangement."
 tuning: "F# standard (F#-B-E-A-C#-F#)"
 guitar: "Rickenbacker 330-style guitar for the bright main part, with a Telecaster-style guitar as a useful additional layer or substitute"

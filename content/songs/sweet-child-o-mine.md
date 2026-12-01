@@ -2,6 +2,7 @@
 title: "Sweet Child O' Mine"
 artist: "Guns N' Roses"
 album: "Appetite for Destruction (1987)"
+date: "2026-11-29"
 description: "A scene-switched recipe for Slash's opening arpeggio, clean verses, Marshall riff and expressive lead tone."
 tuning: "E-flat standard (Eb-Ab-Db-Gb-Bb-Eb)"
 guitar: "Humbucker-equipped Les Paul-style guitar; Slash recorded the album with a handmade 1959 Les Paul replica built by Kris Derrig"

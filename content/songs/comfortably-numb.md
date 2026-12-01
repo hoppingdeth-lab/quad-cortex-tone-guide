@@ -2,6 +2,7 @@
 title: "Comfortably Numb"
 artist: "Pink Floyd"
 album: "The Wall"
+date: "2026-11-18"
 description: "A song-wide electric guitar recipe for Comfortably Numb, from a clean, spacious slide approximation to Gilmour's sustained Strat lead tones."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "Strat-style guitar with single-coil pickups. A hotter bridge pickup is useful; use bridge and neck together for the first solo, then bridge alone for the final solo."

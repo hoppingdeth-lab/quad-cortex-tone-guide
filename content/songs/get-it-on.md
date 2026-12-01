@@ -2,6 +2,7 @@
 title: "Get It On"
 artist: "Bones Owens"
 album: "Love Out of Lemons"
+date: "2026-11-29"
 description: "A gritty, mid-forward blues-rock riff tone with a lift for the hook and a restrained, optional touch of room ambience."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "A Gibson-style guitar with a bridge humbucker is a useful starting point. Bones Owens' documented touring guitars include Gibsons, but the guitar used on this recording is unconfirmed."

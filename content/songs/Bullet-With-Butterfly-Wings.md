@@ -2,6 +2,7 @@
 title: "Bullet With Butterfly Wings"
 artist: "The Smashing Pumpkins"
 album: "Mellon Collie and the Infinite Sadness (1995)"
+date: "2026-11-29"
 description: "Billy Corgan’s droning verse, explosive fuzz chorus and harsher bridge colour, recreated as a practical serial Quad Cortex preset."
 tuning: "E♭ standard (E♭-A♭-D♭-G♭-B♭-E♭)"
 guitar: "A Strat-style guitar is a useful starting point; use the bridge pickup for bite. Corgan identified a 1974 Strat as one guitar used on the song, but the album used many instruments."

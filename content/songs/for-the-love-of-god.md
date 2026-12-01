@@ -2,6 +2,7 @@
 title: "For the Love of God"
 artist: "Steve Vai"
 album: "Passion and Warfare (1990)"
+date: "2026-11-22"
 description: "A singing, expressive seven-string lead tone with smooth sustain, subtle stereo width and spacious delay and reverb."
 tuning: "Seven-string standard (B–E–A–D–G–B–E)"
 guitar: "Seven string - ideally an Ibanez Universe-style instrument. Start with the bridge humbucker for the lead; pickup choice is a practical recommendation, not a verified track-specific setting."

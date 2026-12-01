@@ -2,6 +2,7 @@
 title: "That's What You Get"
 artist: "Paramore"
 album: "RIOT! (2007)"
+date: "2026-11-17"
 description: "A bright, punchy pop-rock crunch inspired by Josh Farro’s rhythmic guitar parts, with Scene settings for lighter sections and full choruses."
 tuning: "Drop D (D-A-D-G-B-E)"
 guitar: "Telecaster Deluxe-style guitar with a bridge humbucker; another clear, humbucker-equipped guitar is a practical alternative."

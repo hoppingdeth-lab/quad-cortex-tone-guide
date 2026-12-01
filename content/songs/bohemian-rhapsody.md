@@ -2,6 +2,7 @@
 title: "Bohemian Rhapsody"
 artist: "Queen"
 album: "A Night at the Opera (1975)"
+date: "2026-11-14"
 description: "Brian May’s distinctive AC30 and treble-booster tone, from the thinner, singing solo to the fuller hard-rock finale."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "Flexible pickup switching. For the solo, select neck and middle pickups out of phase; for the finale, select neck and middle in phase. These are documented Red Special settings, though another guitar may not reproduce its series-wired Burns Tri-Sonic pickups exactly."

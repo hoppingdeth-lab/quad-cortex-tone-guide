@@ -2,6 +2,7 @@
 title: "Sultans of Swing"
 artist: "Dire Straits"
 album: "Dire Straits (1978)"
+date: "2026-11-17"
 description: "A clean, touch-sensitive Strat tone for the fingerpicked rhythm, fills and expressive lead sections."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "Strat-style guitar with single-coil pickups; bridge and middle pickup position"

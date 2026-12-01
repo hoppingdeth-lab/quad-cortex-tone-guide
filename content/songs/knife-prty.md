@@ -2,6 +2,7 @@
 title: "Knife Prty"
 artist: "Deftones"
 album: "White Pony (2000)"
+date: "2026-11-29"
 description: "Stephen Carpenter-inspired Drop C rhythm tone with a dense low end, firm pick attack and dark, sustained high gain."
 tuning: "Drop C (C-G-C-F-A-D)"
 guitar: "Standard-scale ESP seven-string with a bridge humbucker; a six-string in Drop C covers the main guitar range"

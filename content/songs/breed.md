@@ -2,6 +2,7 @@
 title: "Breed"
 artist: "Nirvana"
 album: "Nevermind"
+date: "2026-11-28"
 description: "A raw, direct-to-console distortion tone for Breed, with a separate Tube Screamer-style solo Scene."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "A bridge humbucker guitar is a practical starting point for the thick, aggressive sound. Cobain's exact guitar for this track has not been verified."

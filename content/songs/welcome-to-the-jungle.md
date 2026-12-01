@@ -2,6 +2,7 @@
 title: "Welcome to the Jungle"
 artist: "Guns N' Roses"
 album: "Appetite for Destruction (1987)"
+date: "2026-11-30"
 description: "Slash-inspired, mid-forward Marshall crunch with the song’s delayed intro, dry riff, volume-rolled-back middle and reverberant accents."
 tuning: "E-flat standard (Eb-Ab-Db-Gb-Bb-Eb)"
 guitar: "Les Paul-style guitar with humbuckers; a bridge pickup is a practical starting point. Slash recorded the album with a Kris Derrig-built Les Paul replica and a Seymour Duncan Alnico II Pro bridge pickup."

@@ -2,6 +2,7 @@
 title: "Keep It Close"
 artist: "Bones Owens"
 album: "Bones Owens (2021; first released as a single in 2018)"
+date: "2026-11-22"
 description: "A broad, gritty guitar tone for Keep It Close, with a firm rhythm attack, thick midrange and an optional small lift for the chorus."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "A Gibson-style guitar with a bridge humbucker is a useful starting point. Owens' documented touring guitars include Gibson models, but the session guitar is unconfirmed."

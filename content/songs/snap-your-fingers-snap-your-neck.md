@@ -2,6 +2,7 @@
 title: "Snap Your Fingers, Snap Your Neck"
 artist: "Prong"
 album: "Cleansing (1994)"
+date: "2026-11-19"
 description: "Tommy Victor's crushing industrial groove-metal tone: Drop C riffs, an aggressive Marshall-style amp, tight low end and machine-like rhythmic precision."
 tuning: "Drop C (C-G-C-F-A-D)"
 guitar: "SG or Les Paul-style guitar with a bridge humbucker; a suitably set-up six-string for Drop C"

@@ -2,6 +2,7 @@
 title: "Hot for Teacher"
 artist: "Van Halen"
 album: "1984 (1984)"
+date: "2026-11-30"
 description: "Edward Van Halen's explosive brown sound: a roaring Plexi, articulate tapped notes, swinging shuffle riffs and dynamic clean passages."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "Originally recorded on a Gibson Flying V, use a humbucker guitar; bridge pickup for riffs, neck pickup for quieter passages"

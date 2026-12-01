@@ -2,6 +2,7 @@
 title: "Black Hole Sun"
 artist: "Soundgarden"
 album: "Superunknown (1994)"
+date: "2026-11-23"
 description: "A Quad Cortex approximation of Kim Thayil's aggressive chorus and solo guitar parts on the original studio recording."
 tuning: "Drop D (D-A-D-G-B-E)"
 guitar: "Guild S-100-style guitar with humbuckers is a good starting point using the bridge pickup for bite."

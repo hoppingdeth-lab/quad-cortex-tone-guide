@@ -2,6 +2,7 @@
 title: "Blackened"
 artist: "Metallica"
 album: "...And Justice for All (1988)"
+date: "2026-11-19"
 description: "James Hetfield-inspired studio rhythm tone: tight, aggressive and deliberately scooped, with optional reverse-delay texture for the opening."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "ESP Explorer-style guitar with active humbuckers; bridge pickup recommended"

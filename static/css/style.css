@@ -2115,3 +2115,118 @@ body:has(a[href^="mailto:"]) main a[href^="mailto:"]:hover {
     transition: none;
   }
 }
+
+/* ========================================
+   HOMEPAGE - RECENTLY ADDED RECIPES
+======================================== */
+
+.recent-recipes-section {
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+.recent-recipes-section h2 {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  margin: 10px 0 12px;
+}
+
+.recent-recipes-intro {
+  color: var(--muted);
+  margin: 0 0 26px;
+}
+
+.recent-recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.recent-recipes-grid .recipe-card {
+  height: 100%;
+  min-width: 0;
+}
+
+.recent-recipes-link {
+  display: inline-block;
+  margin-top: 24px;
+  color: var(--teal);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.recent-recipes-link:hover {
+  text-decoration: underline;
+}
+
+.recent-recipes-link:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 4px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .recent-recipes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .recent-recipes-section {
+    margin-top: 45px;
+  }
+
+  .recent-recipes-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+/* ========================================
+   RECENTLY ADDED - LAYOUT REFINEMENTS
+======================================== */
+
+.recent-recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.recent-recipes-grid .recipe-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+}
+
+/* Recently Added link */
+
+.recent-recipes-section a.recent-recipes-link,
+.recent-recipes-section a.recent-recipes-link:visited {
+  color: var(--teal);
+  text-decoration: none;
+}
+
+.recent-recipes-section a.recent-recipes-link:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .recent-recipes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .recent-recipes-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

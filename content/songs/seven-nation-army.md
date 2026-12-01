@@ -2,6 +2,7 @@
 title: "Seven Nation Army"
 artist: "The White Stripes"
 album: "Elephant (2003)"
+date: "2026-11-18"
 description: "A recipe for Jack White's octave-down guitar riff, jangly slide chords and distorted slide solo on the original studio recording."
 tuning: "Open A (E-A-E-A-C#-E)"
 guitar: "A Kay K6533-style hollowbody with a single-coil neck pickup is the closest documented starting point. A hollowbody or neck-pickup guitar can approximate its warm, rounded response."

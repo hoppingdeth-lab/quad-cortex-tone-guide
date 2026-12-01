@@ -2,6 +2,7 @@
 title: "Back in Black"
 artist: "AC/DC"
 album: "Back in Black (1980)"
+date: "2026-11-22"
 description: "Angus Young's unmistakable SG-and-Marshall crunch: punchy open chords, sharp pick attack and a dry, powerful classic-rock sound."
 tuning: "Standard (E-A-D-G-B-E)"
 guitar: "Gibson SG-style guitar with medium-output humbuckers; bridge pickup"

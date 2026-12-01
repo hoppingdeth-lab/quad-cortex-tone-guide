@@ -155,6 +155,61 @@
 
 </section>
 {{ end }}
+
+<!-- Recently Added Recipes -->
+
+{{ $datedRecipes := slice }}
+
+{{ range where site.RegularPages "Section" "songs" }}
+  {{ $recipe := . }}
+  {{ with .Params.date }}
+    {{ $datedRecipes = $datedRecipes | append $recipe }}
+  {{ end }}
+{{ end }}
+
+{{ with $datedRecipes }}
+<section class="recent-recipes-section">
+
+  <div class="eyebrow">Fresh from the Studio</div>
+
+  <h2>Recently Added</h2>
+
+  <p class="recent-recipes-intro">
+    Discover the latest song-inspired Quad Cortex
+    signal chains added to the guide.
+  </p>
+
+  <div class="recent-recipes-grid">
+
+    {{ range first 6 (sort . "Date" "desc") }}
+
+    <a class="recipe-card" href="{{ .RelPermalink }}">
+
+      <div class="recipe-card-artist">
+        {{ .Params.artist }}
+      </div>
+
+      <h3>{{ .Title }}</h3>
+
+      <p>{{ .Params.description }}</p>
+
+      <div class="recipe-card-footer">
+        <span>{{ .Date.Format "2 Jan 2006" }}</span>
+        <span class="recipe-card-arrow">&rarr;</span>
+      </div>
+
+    </a>
+
+    {{ end }}
+
+  </div>
+
+  <a href="/songs/" class="recent-recipes-link">
+    Explore All Recipes &rarr;
+  </a>
+
+</section>
+{{ end }}
 </main>
 {{ partial "footer.html" . }}
 </body>
