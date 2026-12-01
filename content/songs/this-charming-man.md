@@ -224,4 +224,3 @@ troubleshooting:
       higher. Check intonation and follow the tuning required by
       your chosen transcription.
 ---
-```
