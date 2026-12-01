@@ -79,6 +79,13 @@
       </div>
 
       <div class="filter-select">
+        <label for="artist-filter">Artist / Band</label>
+        <select id="artist-filter">
+          <option value="">All artists</option>
+        </select>
+      </div>
+
+      <div class="filter-select">
         <label for="tone-filter">Tone type</label>
         <select id="tone-filter">
           <option value="">All tones</option>
@@ -121,6 +128,7 @@
         class="recipe-card"
         href="{{ .RelPermalink }}"
         data-search="{{ .Title }} {{ .Params.artist }}"
+        data-artist="{{ .Params.artist }}"
         data-tone="{{ .Params.tone_type }}"
         data-tuning="{{ .Params.tuning }}">
 
