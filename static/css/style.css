@@ -2230,3 +2230,46 @@ body:has(a[href^="mailto:"]) main a[href^="mailto:"]:hover {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ========================================
+   HOMEPAGE - CONSISTENT SECTION LINKS
+======================================== */
+
+.homepage-section-link,
+.homepage-section-link:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  color: var(--teal);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.homepage-section-link:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.homepage-section-link:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+/* Consistent homepage section headings */
+
+#recipes .featured-recipes-heading h2,
+.browse-artists-section h2,
+.recent-recipes-section h2 {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 18px;
+}/* Widen homepage introduction to match recipe grid */
+
+.hero > p {
+  max-width: 100%;
+}

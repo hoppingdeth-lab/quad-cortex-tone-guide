@@ -45,16 +45,12 @@
       <h1>Build the recipe<br>Create the sound</h1>
       <p>
         Song-inspired ‘Recipes’ for building Quad Cortex signal chains, featuring practical amp and effects settings alongside step-by-step guides to help you cook great guitar tones.
-      </p>    
+      </p>
     </section>
-
 <section id="recipes">
-  <div class="eyebrow">Explore the Sounds</div>
-
-  <div class="featured-recipes-heading">
+    <div class="featured-recipes-heading">
     <h2>Featured Recipes</h2>
   </div>
-
   <div class="homepage-recipe-grid">
     
   {{ $featuredSlugs := slice
@@ -91,8 +87,8 @@
   {{ end }}
   </div>
 
-  <a href="/songs/" class="button">
-    View All Recipes
+    <a href="/songs/" class="homepage-section-link">
+      View All Recipes &rarr;
   </a>
 </section>
 
@@ -113,13 +109,7 @@
 {{ with $artists }}
 <section class="browse-artists-section">
 
-  <div class="eyebrow">Find Your Sound</div>
-
   <h2>Browse by Artist</h2>
-
-  <p class="browse-artists-intro">
-    Explore guitar tones inspired by your favourite
-    bands and artists.
   </p>
 
   <div class="browse-artists-grid">
@@ -149,8 +139,8 @@
 
   </div>
 
-  <a href="/songs/" class="browse-artists-link">
-    Explore All Artists &rarr;
+  <a href="/songs/" class="homepage-section-link">
+    Browse All Artists &rarr;
   </a>
 
 </section>
@@ -170,14 +160,7 @@
 {{ with $datedRecipes }}
 <section class="recent-recipes-section">
 
-  <div class="eyebrow">Fresh from the Studio</div>
-
   <h2>Recently Added</h2>
-
-  <p class="recent-recipes-intro">
-    Discover the latest song-inspired Quad Cortex
-    signal chains added to the guide.
-  </p>
 
   <div class="recent-recipes-grid">
 
@@ -204,8 +187,8 @@
 
   </div>
 
-  <a href="/songs/" class="recent-recipes-link">
-    Explore All Recipes &rarr;
+  <a href="/songs/" class="homepage-section-link">
+    View All Recipes &rarr;
   </a>
 
 </section>
