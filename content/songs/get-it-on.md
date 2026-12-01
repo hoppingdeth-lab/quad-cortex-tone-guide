@@ -35,7 +35,7 @@ sound: >-
   basic riff tone remains consistent through the song.
 
 beginner_route: |-
-  Start with Watt D103 Normal and 412 Watt S4123. Add Brit Blues at low gain until the riff has a rough edge but still sounds clear. 
+  Start with Watt D103 Normal and 412 Watt S4123. Add Brit Blues at low gain until the riff has a rough edge but still sounds clear.
   
   Keep Room bypassed at first. Play the main riff at an even volume, then use the second Scene for a small lift on the hook or ending.
 
