@@ -1,100 +1,146 @@
 ---
 title: "Keep It Close"
 artist: "Bones Owens"
-album: "Bones Owens (2021; first released as a single in 2018)"
-date: "2026-11-22"
-description: "A broad, gritty guitar tone for Keep It Close, with a firm rhythm attack, thick midrange and an optional small lift for the chorus."
+album: "Bones Owens (2021)"
+date: "2026-12-02"
+description: "A loud, mid-forward Hiwatt-style rock tone for the riff-driven wall of guitar in Keep It Close, built from a boosted DR103-style amp and a Hiwatt 4x12."
 tuning: "Standard (E-A-D-G-B-E)"
-guitar: "A Gibson-style guitar with a bridge humbucker is a useful starting point. Owens' documented touring guitars include Gibson models, but the session guitar is unconfirmed."
-playing_style: "Play the riff with steady downbeats, a firm pick attack and tight chord changes. Keep fills short and let the repeated hook and groove carry the song."
-tone_type: "Crunch"
+guitar: "Semi-hollow or solid-body guitar with a bridge humbucker. A Gibson ES-355-style guitar is the documented reference for Owens' wider rig."
+playing_style: "Open-string riffing, ringing chords, firm pick attack and dynamic control from the guitar volume"
+tone_type: "Overdrive"
 draft: false
 
 chain:
-  - name: "Myth Drive"
+  - name: "SIMPLE GATE"
+    type: "gate"
+    description: "Quietens noise before the boost and amp without cutting the decay of ringing chords."
+
+  - name: "MYTH DRIVE"
     type: "overdrive"
-    description: "Stock Klon Centaur model used as a low-gain push into the amp. This is an ear-led proposal informed by Owens' documented touring rig, not a verified session effect."
+    description: "Klon-style boost that pushes the Hiwatt-style amp, adding midrange focus and level."
 
-  - name: "Brit TM45 Patch"
+  - name: "Watt D103 Normal"
     type: "amp"
-    description: "Stock Marshall JTM45 model with patched inputs. It provides a responsive, mid-forward British crunch as a practical tonal match for the song's guitar-heavy rock sound."
+    description: "Hiwatt DR103-style amp: clear, tight and high in headroom, driven by the boost."
 
-  - name: "412 Brit 60B GB '71"
+  - name: "412 Watt S4123"
     type: "cab"
-    description: "Stock Marshall 4x12 Greenback-style cabinet. It supplies a broad, layered rock voice; it is not a confirmed cabinet from the recording."
+    description: "Hiwatt-style 4x12 cabinet for a focused, powerful midrange and tight low end."
 
-  - name: "Room"
+  - name: "TAPE DELAY"
+    type: "delay"
+    description: "Short, low-mix delay for the final Scene only, to add depth without blurring the riff."
+
+  - name: "ROOM"
     type: "reverb"
-    optional: true
-    description: "Optional low-level room ambience for a little depth. No specific reverb device or setting has been verified for the recording."
+    description: "Small room ambience to keep the guitar close and live-sounding rather than washed out."
 
 sound: >-
-  Aim for a guitar-heavy, stomping rock sound with broad chords, a firm downbeat and a gritty midrange. The amp should supply most of the crunch; Myth Drive adds density and sustain without turning the sound into a saturated fuzz tone. Keep the core riff sound consistent. The hook may take a small practical lift, while the sparse optional room ambience should not soften the rhythmic attack.
+  The guitar should sound loud, direct and mid-forward, with a clear, firm pick attack and a tight low end. A Hiwatt-style amp stays articulate when pushed, so chords should keep their definition even when the riff is heavily driven. The tone is thick rather than
+  scooped or fuzzy.
+  The riff should feel like a wall of guitar without losing the individual notes. The upper midrange carries the aggression, while a small amount of room keeps the sound live and physical rather than polished or atmospheric.
+  Rolling the guitar volume back should clean the sound up while keeping the character. In the push Scene, extra boost and level should make the guitar feel bigger, not simply noisier.
 
 beginner_route: |-
-  Start with Brit TM45 Patch and 412 Brit 60B GB '71. Dial in a clear crunch before switching on Myth Drive at low gain. Play the riff with a steady downbeat and check that the chords remain distinct. 
-  
-  Leave Room bypassed unless the sound feels too dry in your monitoring setup.
+  Start with Watt D103 Normal and the 412 Watt S4123 cabinet. Add Myth Drive before the amp and use it to push the Hiwatt-style amp into a firm, driven rock crunch. Use the bridge pickup and set the guitar volume near maximum.
+
+  Add a little Room reverb at the end of the chain. Keep Tape Delay bypassed until you want extra depth in the final Scene.
+
+  If the riff sounds thin, raise the amp Middle or the Myth Drive level. If it sounds harsh, lower Treble or Presence. If it sounds muddy, lower Bass or the Myth Drive gain.
 
 veteran_notes: |-
-  Keep It Close was released as a single in 2018 and later appeared on Owens' self-titled 2021 album. Owens said the song helped set the direction for that album; coverage describes its guitar-heavy, stomping rock character and Oasis-like wall of sound. 
-  
-  No reliable song-specific recording guitar, amp, cabinet or effect settings have been found. Premier Guitar's 2021 touring rundown documents Gibson guitars, an Echopark amp with a JTM45-style voice, Hiwatt gear and a Klon Centaur, but that rig rundown does not establish the studio chain for this song. Myth Drive is therefore a useful stock Klon-style push based on Owens' broader gear context, not a claim that the pedal was used on the recording. 
-  
-  The amp and cabinet are tonal choices. Keep modulation and delay out unless direct comparison with your reference recording gives you a clear reason to add them.
+  Premier Guitar documents Bones Owens using a 1990s Audio Brothers Hiwatt Custom 100 DR103, mostly for a bass-heavy tone in his duo setup, alongside an Echopark Vibramatic. His board includes a Klon, a Spaceman Saturn V booster and Pete Cornish pedals. The DR103 in that rig is paired with an early-1970s Marshall 2034 cabinet with two 15-inch speakers.
 
-before_you_build: >-
-  Tuning for the recording has not been verified in the sources reviewed. Begin in Standard E, then check the riff against your reference. A bridge humbucker is a practical choice for the thick, assertive rhythm sound, but the studio guitar and pickup selection remain unconfirmed. Set the guitar volume fully up before balancing the amp and Myth Drive.
+  Cant's find a clear source to what amp, cabinet or pedals used on the Keep It Close recording. This recipe is therefore an informed, ear-led Hiwatt interpretation of his wider rig, not a reconstruction of the studio chain.
 
-build_intro: >-
-  These are practical Quad Cortex starting points, not recovered session settings. Use the dial ranges on your device as a guide and match the Scene levels by ear.
+  Watt D103 Normal is used instead of Bright because the Hiwatt already cuts well and a semi-hollow humbucker guitar can sound harsh through the Bright voicing. Try Watt D103 Bright if the riff needs more bite.
+ 
+  412 Watt S4123 is based on a Hiwatt 4x12 cabinet. It is a substitute for his documented Marshall-cab setup, not a model of it. For a Marshall-style alternative, try 412 Brit 60B GB ’71.
+
+before_you_build: |-
+  This is an original, ear-led Quad Cortex recipe. It is not a supplied preset, a Neural Capture or a claim to reproduce the exact studio signal chain. 
+  Use standard EADGBE tuning unless the passage you are playing needs a different tuning. Published chord charts for the song disagree, so check them against the recording. 
+  Use the bridge humbucker as the main pickup. Set the guitar volume near maximum for the full tone and roll it back slightly to clean up the attack.
+  This preset uses one serial signal path. No parallel routing is required. Use Scenes to change drive, ambience and delay.
+
+build_intro: |-
+  These values are practical starting points, not verified recording-session settings. Control names and ranges can differ between Quad Cortex devices and firmware versions, so adjust by ear. The priority is a firm, defined Hiwatt-style riff tone with a small room ambience and clear dynamics
+  between Scenes.
 
 build_steps:
   - title: "Prepare the guitar"
     description: >-
-      Begin in Standard E with a bridge humbucker or a similar full-output pickup. Set the guitar volume fully up and use a firm, even pick attack. If your reference sounds lower or higher than this baseline, retune to match it before adjusting the preset.
+      Use standard EADGBE tuning and the bridge humbucker. Set the guitar volume near maximum for the main sound. Check that the input level
+      is healthy without clipping.
 
-  - title: "Set the JTM45-style amp"
+  - title: "Set the noise gate"
     description: >-
-      Add Brit TM45 Patch. Start with the Bright volume around 4.5/10 and Normal volume around 5/10, Bass 4.5/10, Middle 6/10, Treble 5/10 and Presence 4.5/10 where equivalent controls are available. Raise the amp volume until the riff has a lively crunch, but keep the pick attack clear. These are suggested positions, not recording settings.
+      Place Simple Gate first in the chain. Start with a low threshold and raise it only until pauses between riffs are quiet. Reduce it if ringing chords are cut short.
 
-  - title: "Choose the cabinet"
+  - title: "Set up the Hiwatt-style amp"
     description: >-
-      Place 412 Brit 60B GB '71 after the amp. If the cab controls allow it, start with a dynamic microphone near the speaker edge and slightly off axis. Try a low cut around 80 Hz and a high cut around 8 kHz as starting points. Move the microphone towards the centre if the sound lacks bite; move it towards the edge if the upper mids are too sharp.
+      Choose Watt D103 Normal. Start with Volume or Gain around 5/10, Bass 4/10, Middle 6/10, Treble 5.5/10 and Presence 4.5/10 where these
+      controls are available. The amp should stay tight and clear, with the driven crunch coming largely from the boost. Raise the Middle before adding gain if the riff sounds thin.
 
-  - title: "Add Myth Drive"
+  - title: "Add the cabinet"
     description: >-
-      Put Myth Drive before the amp. Begin with Gain around 2/10, Treble near 5/10 and Output around 6/10, then balance the output against the bypassed sound. The aim is a little more push, sustain and thickness, not a separate high-gain distortion sound. Adjust these values to the actual control ranges on your device.
+      Follow the amp with 412 Watt S4123. Start with a dynamic microphone slightly off-centre on the cone. If the cabinet block has filters, try a high-pass near 80 Hz and a low-pass near 7 kHz. Move the microphone further off-axis if the tone sounds too sharp.
 
-  - title: "Set optional room ambience"
+  - title: "Add the Klon-style boost"
     description: >-
-      Place Room after the cabinet. Keep the decay short, around 0.7–1.0 seconds, and the mix low, around 5–8% if those controls are available. Bypass it if it blurs the riff. This is a practical touch of space, not a documented effect on the recording.
+      Place Myth Drive between Simple Gate and the amp. Start with Gain around 4/10, Level around 6.5/10 and Tone around 5.5/10 where these controls are available. The boost should push the amp into sustained crunch and add midrange focus. If the riff becomes fuzzy, lower the Gain. If it is too quiet, raise the Level.
 
-  - title: "Balance the Scenes"
+  - title: "Add the room ambience"
     description: >-
-      Use Scene A for the main riff and verse sound. For Scene B, raise Myth Drive Output slightly and match the perceived level for the hook or ending. Keep the amp and cabinet settings the same; this small lift is a performance suggestion rather than a verified studio change.
+      Place Room after the cabinet and delay. Use a small space, a short decay and a low mix of around 10 to 15 percent where available. The guitar should sound live and close, not distant.
+
+  - title: "Add the optional delay"
+    description: >-
+      Place Tape Delay after the cabinet and before Room. Start with a delay time around 280 ms, Feedback around 20 percent and Mix around
+      12 percent. Keep it bypassed in the first two Scenes. This is an ear-led addition, not a documented part of the original sound.
+
+  - title: "Programme and balance the Scenes"
+    description: >-
+      Scene A is the main riff with Myth Drive on and Tape Delay off. Scene B reduces the Myth Drive gain and level for a pulled-back section. Scene C increases the Myth Drive level slightly and turns Tape Delay on. Match perceived loudness across Scenes with output or level controls.
 
 scenes:
   - id: "A"
     name: "Main Riff"
     description: >-
-      Use Brit TM45 Patch and 412 Brit 60B GB '71 with Myth Drive at low gain and level matched to bypass. Keep Room off or barely audible. The riff should sound full and assertive, with a strong downbeat and clear chord changes.
+      The full Hiwatt-style riff sound. Myth Drive is on, Watt D103 Normal is driven into 412 Watt S4123, Tape Delay is off and Room is low. The guitar should be loud, tight and mid-forward.
 
   - id: "B"
-    name: "Hook Lift"
+    name: "Pulled Back"
     description: >-
-      Keep the same serial chain and raise Myth Drive Output slightly for a modest lift on the hook, fills or ending. Match the Scene volume so the sound becomes more present without a large jump in loudness or gain. This is a practical performance Scene, not a documented configuration from the recording.
+      A leaner version for quieter passages. Reduce Myth Drive Gain and Level slightly, keeping the same cabinet and Room. The attack should soften while the character stays recognisable. Rolling back the guitar volume also works well.
+
+  - id: "C"
+    name: "Push and Space"
+    description: >-
+      For big choruses or lead moments. Raise Myth Drive Level a little and turn Tape Delay on at a low mix. Room can increase slightly. The guitar should feel bigger and more sustained without smearing the attack.
 
 troubleshooting:
-  - problem: "The sound is too clean."
-    solution: "Raise Brit TM45 Patch volume slightly first. If it still needs more density, increase Myth Drive Gain a small amount."
+  - problem: "Too thin or small"
+    solution: >-
+      Raise the amp Middle and the Myth Drive Level. Check you are on the bridge pickup with the guitar volume high. Try Watt D103 Bright only if the tone is dull rather than thin.
 
-  - problem: "The sound is too distorted."
-    solution: "Lower Myth Drive Gain and reduce the amp volume until the chords regain definition. Keep the bridge pickup and guitar input level in mind."
+  - problem: "Too harsh or fizzy"
+    solution: >-
+      Lower Treble and Presence, reduce the Myth Drive Tone, or move the cabinet microphone further from the centre of the cone. Lower the cabinet low-pass filter if needed.
 
-  - problem: "The chords sound muddy."
-    solution: "Reduce Bass slightly, check the cabinet low cut, and lower Myth Drive Gain before cutting too much midrange."
+  - problem: "Too muddy"
+    solution: >-
+      Lower the amp Bass or the Myth Drive Gain, and raise the cabinet high-pass towards 90 Hz. The Hiwatt-style amp should stay tight.
 
-  - problem: "The chorus Scene jumps in volume."
-    solution: "Reduce Myth Drive Output in Scene B until it is only a small lift over Scene A."
+  - problem: "Not enough gain"
+    solution: >-
+      Raise the Myth Drive Gain or Level before turning up the amp. The amp is clean-leaning, so the boost does much of the work.
+
+  - problem: "Delay blurs the riff"
+    solution: >-
+      Bypass Tape Delay in Scenes A and B, or lower its Mix to around 8 percent and shorten the delay time.
+
+  - problem: "Scenes jump in volume"
+    solution: >-
+      Compare Scenes at the same monitoring level and adjust Scene output levels. Check that the delay and reverb mixes are not adding apparent volume.
 ---
